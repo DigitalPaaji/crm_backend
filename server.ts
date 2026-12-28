@@ -43,6 +43,9 @@ app.get("/ping",(req,res)=>{
     return res.send("pong crm")
 })
 
+
+
+
 app.get("/uploads/video/:filename",watchVideo)
 app.use("/api/v1/auth",AuthRoute)
 

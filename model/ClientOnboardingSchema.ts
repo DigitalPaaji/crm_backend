@@ -52,6 +52,41 @@ const ClientOnboardingSchema = new Schema(
       trim: true,
       default: "",
     },
+    designation: {
+      type: String,
+      trim: true,
+      default: "",
+    },
+    bizmodel: {
+      type: String,
+      trim: true,
+      default: "B2B",
+    },
+    brandfont: {
+      type: String,
+      trim: true,
+      default: " ",
+    },
+    in_house_team: {
+      type: String,
+      trim: true,
+      default: "",
+    },
+    target_location: {
+      type: String,
+      trim: true,
+      default: "",
+    },
+    showcasing_videos: {
+      type: String,
+      trim: true,
+      default: "",
+    },
+    contact_for_approvals: {
+      type: String,
+      trim: true,
+      default: "",
+    },
 
     businessAge: {
       type: String,
@@ -148,10 +183,10 @@ const ClientOnboardingSchema = new Schema(
       default: "",
     },
 
-    youBetter: {
-      type: String,
-      default: "",
-    },
+    // youBetter: {
+    //   type: String,
+    //   default: "",
+    // },
 
     usp: {
       type: String,

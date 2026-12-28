@@ -18,18 +18,21 @@ export const createClientOnboarding = async (
       city,
       businessDesc,
       businessAge,
-
+     designation,
       ownerAgeRange,
       gender,
       customersLocation,
-      
-
+      bizmodel,
+     in_house_team,
+     target_location,
+     showcasing_videos,
+     contact_for_approvals,
       brandPersonality,
       brandColors,
       logoStatus,
       brandAdmire,
       brandFeel,
-
+       brandfont,
       platforms,
       handles,
       followers,
@@ -39,7 +42,7 @@ export const createClientOnboarding = async (
 
       competitors,
       competitorsBetter,
-      youBetter,
+      // youBetter,
       usp,
 
       primaryGoal,
@@ -122,9 +125,11 @@ export const createClientOnboarding = async (
       city: String(city).trim(),
       businessDesc: String(businessDesc).trim(),
       businessAge: businessAge || "",
+      designation: designation || "",
 
       ownerAgeRange: ownerAgeRange || "",
       gender: gender || "",
+      bizmodel: bizmodel || "",
       customersLocation: customersLocation || "",
       incomeLevel: incomeLevel || "",
       customersProblem: String(customersProblem).trim(),
@@ -145,6 +150,11 @@ export const createClientOnboarding = async (
       logoStatus: logoStatus || "",
       brandAdmire: brandAdmire || "",
       brandFeel: brandFeel || "",
+      brandfont: brandfont || "",
+      in_house_team: in_house_team || "",
+      target_location: target_location || "",
+      showcasing_videos: showcasing_videos || "",
+      contact_for_approvals: contact_for_approvals || "",
 
       platforms: Array.isArray(platforms)
         ? platforms
@@ -160,7 +170,7 @@ export const createClientOnboarding = async (
 
       competitors: competitors || "",
       competitorsBetter: competitorsBetter || "",
-      youBetter: youBetter || "",
+      // youBetter: youBetter || "",
       usp: usp || "",
 
       primaryGoal: primaryGoal || "",
