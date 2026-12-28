@@ -155,7 +155,8 @@ export const createClientOnboarding = async (
       target_location: target_location || "",
       showcasing_videos: showcasing_videos || "",
       contact_for_approvals: contact_for_approvals || "",
-
+      
+      
       platforms: Array.isArray(platforms)
         ? platforms
         : platforms
@@ -170,7 +171,6 @@ export const createClientOnboarding = async (
 
       competitors: competitors || "",
       competitorsBetter: competitorsBetter || "",
-      // youBetter: youBetter || "",
       usp: usp || "",
 
       primaryGoal: primaryGoal || "",
